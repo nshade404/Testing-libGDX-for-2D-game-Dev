@@ -1,0 +1,7 @@
+Good day, adventurer!
+
+We heard help was coming.
+
+Are these the supplies for us?
+
+Press E to deliver, or C to leave.

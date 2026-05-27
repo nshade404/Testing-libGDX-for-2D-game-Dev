@@ -1,0 +1,13 @@
+Hello there, brave adventurer!
+
+I have a special delivery task for you.
+
+The villagers need these supplies delivered to the houses.
+
+Follow the grey rectangles to find each house.
+
+Press E near each house to deliver the supplies.
+
+Press C to close this dialog.
+
+Return here when you have completed all deliveries!

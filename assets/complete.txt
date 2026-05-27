@@ -1,0 +1,9 @@
+Excellent work, brave adventurer!
+
+You have delivered supplies to all the houses.
+
+The village thanks you for your service!
+
+Press C to close this dialog.
+
+Quest Complete!

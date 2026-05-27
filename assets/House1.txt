@@ -1,0 +1,7 @@
+Hello adventurer!
+
+I've been waiting for supplies.
+
+Would you like to deliver the supplies?
+
+Press E to deliver, or C to leave.

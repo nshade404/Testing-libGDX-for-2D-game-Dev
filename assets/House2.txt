@@ -1,0 +1,7 @@
+Greetings, traveler!
+
+My family is in need of these supplies.
+
+Would you like to deliver them?
+
+Press E to deliver, or C to leave.
